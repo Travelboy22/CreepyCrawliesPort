@@ -1,0 +1,44 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="creepycrawliesport"
+version="${version}"
+displayName="TFC: Creepy-crawlies (Unofficial Port)"
+logoFile="icon.png"
+authors="RTCornejo (original mod), Travelboy22 (this port)"
+credits="TFC: Creepy-crawlies by RTCornejo. MIT licensed, Copyright (c) 2024 RTCornejo. Ported to NeoForge 1.21.1 by Travelboy22."
+displayURL="https://github.com/RTCornejo/tfc-creepycrawlies"
+description='''
+Unofficial NeoForge 1.21.1 port of TFC: Creepy-crawlies for TerraFirmaCraft 4.2: dig worms out of mud with a worm stick, catch bees and beached fish with a net, and use worms and bees as fishing bait.
+'''
+
+[[dependencies.creepycrawliesport]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.234,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.creepycrawliesport]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.creepycrawliesport]]
+    modId="tfc"
+    type="required"
+    versionRange="[4.2.15,4.3)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.creepycrawliesport]]
+    modId="creepycrawlies"
+    type="incompatible"
+    reason="This is an unofficial port of TFC: Creepy-crawlies. Use one or the other, not both."
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
