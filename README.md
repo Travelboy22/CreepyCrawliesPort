@@ -45,6 +45,7 @@ If TFC: Creepy-crawlies ever gets an official 1.21.1 release, use that instead: 
 - Right click a TFC water creature that is **out of water** (a fish you just reeled in, a beached squid, a crab, a
   jellyfish) to catch it. You get the same items as if you had killed it, and it is gone. Creatures still in water
   can't be caught, and neither can the big ones that need large bait (orcas and dolphins).
+- Be quick: TFC fish only survive a few seconds out of water.
 - 64 uses. Fits on a TFC tool rack.
 
 ### Worm and Bee
@@ -52,7 +53,9 @@ If TFC: Creepy-crawlies ever gets an official 1.21.1 release, use that instead: 
 
 ## For modpack makers
 
-### Config (`serverconfig/creepycrawliesport-server.toml`, synced to clients)
+### Config (`config/creepycrawliesport-server.toml`, synced to clients)
+A copy in a world's `serverconfig/` folder overrides it for that world.
+
 | Option | Default | Range | What it does |
 |---|---|---|---|
 | `wormChance` | 0.2 | 0 to 1 | Chance that one worm stick dig finds worms. |

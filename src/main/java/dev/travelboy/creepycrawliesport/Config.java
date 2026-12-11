@@ -3,7 +3,8 @@ package dev.travelboy.creepycrawliesport;
 import net.neoforged.neoforge.common.ModConfigSpec;
 
 /**
- * Server config ({@code <world>/serverconfig/creepycrawliesport-server.toml}). NeoForge syncs it to clients.
+ * Server config ({@code config/creepycrawliesport-server.toml}; a copy in {@code <world>/serverconfig/} overrides it).
+ * NeoForge syncs it to clients.
  * <p>
  * Defaults are the original mod's hard-coded values. Item durability is not here: it is fixed when items are
  * registered, before configs load. Pack makers can change it with KubeJS item modification instead.

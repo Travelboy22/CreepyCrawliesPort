@@ -27,6 +27,6 @@ and TerraFirmaCraft 4.2.
 - The net acts on the server only; the client just returns success. Items that don't fit in the inventory drop.
 
 ## Added for modpack makers
-- Server config `creepycrawliesport-server.toml`: `wormChance` (0.2), `rainMultiplier` (1.5), `wormstickUseTicks` (72).
+- Server config `config/creepycrawliesport-server.toml` (per-world override in `<world>/serverconfig/`): `wormChance` (0.2), `rainMultiplier` (1.5), `wormstickUseTicks` (72).
 - NeoForge events `WormStickDigEvent` (cancellable, settable chance) and `NetCatchEvent` (cancellable, mutable drop
   list), usable from KubeJS `NativeEvents` without a KubeJS dependency.
