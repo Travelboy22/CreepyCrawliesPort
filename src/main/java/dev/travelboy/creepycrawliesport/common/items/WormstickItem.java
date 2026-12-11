@@ -64,7 +64,7 @@ public class WormstickItem extends Item {
         if (!player.isCreative()) {
             stack.hurtAndBreak(1, player, LivingEntity.getSlotForHand(player.getUsedItemHand()));
         }
-        double chance = Math.min(1.0, Config.wormChance() * (level.isRainingAt(pos) ? Config.rainMultiplier() : 1.0));
+        double chance = Math.min(1.0, Config.wormChance() * (level.isRainingAt(pos.above()) ? Config.rainMultiplier() : 1.0));
 
         WormStickDigEvent event = NeoForge.EVENT_BUS.post(new WormStickDigEvent(player, pos, state, chance));
         if (event.isCanceled() || level.random.nextDouble() >= event.getChance()) return;

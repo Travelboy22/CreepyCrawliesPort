@@ -123,7 +123,7 @@ public final class ExtraGameTests {
             // so here we only check the math matches what the level reports. Real rain is checked in game.
             level.setWeatherParameters(0, 6000, true, false);
             level.setRainLevel(1.0F);
-            boolean raining = level.isRainingAt(abs);
+            boolean raining = level.isRainingAt(abs.above());
             lastChance = null;
             dig(helper, player, new ItemStack(ModItems.WORMSTICK.get()));
             double expected = raining ? 0.3 : 0.2;

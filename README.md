@@ -30,7 +30,7 @@ If TFC: Creepy-crawlies ever gets an official 1.21.1 release, use that instead: 
 ### Worm Stick
 - Recipe (shapeless): any knife and two sticks. The knife takes one point of damage and stays in the grid.
 - Look at mud and hold right click. After about 3.5 seconds (72 ticks) the stick loses one durability and you have
-  a 20% chance to find a worm. The chance is 1.5 times higher (30%) while it rains on that block.
+  a 20% chance to find a worm. The chance is 1.5 times higher (30%) while it rains (not snows) on that block.
 - 8 uses. Works on every TFC mud, every TFC muddy roots block, vanilla mud and muddy mangrove roots.
 - Fits on a TFC tool rack.
 
@@ -113,6 +113,8 @@ NativeEvents.onEvent('dev.travelboy.creepycrawliesport.event.NetCatchEvent', e =
   muddy roots block instead of a list of the old soils.
 - Bees are recognised by entity type (a tag) instead of by the name "Bee", so name tags and other languages don't
   matter.
+- The rain bonus works. The original checked for rain inside the mud block itself, which is never true, so the
+  bonus never applied there.
 - When your inventory is full, catches and worms drop at your feet instead of being lost.
 - The net only works on the server side, so the caught mob no longer flickers on the client first.
 - The numbers above are configurable, the dig result is a loot table, and two events were added for scripts.

@@ -1,3 +1,10 @@
+# TFC: Creepy-crawlies (Unofficial Port) 1.0.1 for Minecraft 1.21.1 (NeoForge)
+
+## Fixed
+- The worm stick's rain bonus now works. It checked for rain inside the mud block, which is solid, so the chance
+  never went up. It now checks the space above the block, so the chance is 30% instead of 20% while it rains there
+  (not while it snows). The original mod had the same mistake.
+
 # TFC: Creepy-crawlies (Unofficial Port) 1.0.0 for Minecraft 1.21.1 (NeoForge)
 
 First release. An unofficial port by Travelboy22 of TFC: Creepy-crawlies 1.1.0 (RTCornejo, MIT) to NeoForge 1.21.1
